@@ -1,0 +1,15 @@
+# Binary
+fileserver.exe
+fileserver
+
+# Log files
+server.log
+
+# Go vendor
+/vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
